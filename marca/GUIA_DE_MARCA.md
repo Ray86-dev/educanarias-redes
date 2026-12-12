@@ -1,6 +1,6 @@
 # Guía de marca de EduCanarias
 
-Resumen visual en una imagen: [`hoja-de-marca.png`](hoja-de-marca.png).
+Resumen visual en una imagen: [`hoja-de-marca.png`](hoja-de-marca.png) (pendiente de rehacer con la paleta del 12-XII-2026).
 
 ## Qué es EduCanarias
 
@@ -39,48 +39,61 @@ Los SVG llevan el nombre en trazos: no hace falta tener la tipografía instalada
 - Deformarlo, girarlo, ponerle sombra, contorno o degradado.
 - Cambiar sus colores o separar el sol, la montaña y el mar.
 - Escribir «EduCanarias» con otra tipografía junto al isotipo: usar siempre los archivos.
-- Ponerlo sobre fondos con poco contraste (el isotipo ya trae su cuadrado oscuro: funciona sobre casi todo).
+- Ponerlo sobre fondos con poco contraste (el isotipo ya trae su cuadrado azul tinta: funciona sobre casi todo).
 - Escribir el nombre de otra forma: **EduCanarias**, junto y con dos mayúsculas. Ni «Edu Canarias» ni «Educanarias».
 
 ## Colores
 
 ![Hoja de marca](hoja-de-marca.png)
 
-**Principales** (la marca es, sobre todo, papel claro, tinta oscura y un azul para lo importante):
+**Principales** (la marca es, sobre todo, papel claro, tinta oscura y un azul para lo importante). Desde el 12-XII-2026
+la paleta sale del *Diccionario de combinaciones de colores* de **Wada Sanzo** (1933) y no de los colores por defecto de
+las herramientas web: el azul es un azul de tinta de imprenta, no el azul eléctrico de pantalla que usan tantas webs
+hechas con IA. Entre paréntesis, el color del diccionario del que sale cada uno.
 
 | Nombre | HEX | RGB | Uso |
 |---|---|---|---|
-| Tinta | `#1C1917` | 28 · 25 · 23 | Texto, fondos oscuros, cuadrado del isotipo |
-| Papel | `#FAFAF9` | 250 · 250 · 249 | Fondo principal |
-| Azul | `#2563EB` | 37 · 99 · 235 | Acentos, enlaces, botones, la palabra que se quiere resaltar |
-| Mar | `#60A5FA` | 96 · 165 · 250 | La línea del mar del isotipo; detalles sobre fondo oscuro |
-| Sol | `#FDE68A` | 253 · 230 · 138 | El sol del isotipo; resaltar sobre fondo oscuro |
+| Tinta | `#1C1917` | 28 · 25 · 23 | Texto, fondos oscuros |
+| Papel | `#F7F4EE` | 247 · 244 · 238 | Fondo principal |
+| **Azul tinta** | `#22385A` | 34 · 56 · 90 | Acentos, enlaces, botones, la palabra que se quiere resaltar, **cuadrado del isotipo** (entre Dark Tyrian Blue y Violet Blue) |
+| Mar | `#A5C8D1` | 165 · 200 · 209 | La línea del mar del isotipo; detalles sobre fondo oscuro (Light Glaucous Blue) |
+| Sol | `#FBE6A0` | 251 · 230 · 160 | El sol del isotipo; resaltar sobre fondo oscuro (Naples Yellow) |
+| Terracota | `#AE5224` | 174 · 82 · 36 | Segundo acento, con mesura: subrayados y marcas a mano, «Nuevo» (Burnt Sienna) |
+| Ocre | `#E2B540` | 226 · 181 · 64 | Rotulador: un trazo detrás de una palabra; nunca color de texto (Yellow Ocher) |
+
+Antes: azul `#2563EB`, papel `#FAFAF9`, mar `#60A5FA`, sol `#FDE68A`, cuadrado del isotipo en tinta.
 
 **Apoyo**:
 
 | Nombre | HEX | RGB | Uso |
 |---|---|---|---|
 | Tinta 2 | `#44403C` | 68 · 64 · 60 | Texto secundario |
-| Gris | `#78716C` | 120 · 113 · 108 | Notas, pies, la URL |
-| Línea | `#E7E5E4` | 231 · 229 · 228 | Bordes y separadores |
-| Papel 2 | `#F5F5F4` | 245 · 245 · 244 | Fondos de tarjetas |
-| Azul suave | `#DBEAFE` | 219 · 234 · 254 | Fondos de etiquetas azules |
-| Verde | `#059669` | 5 · 150 · 105 | «Gratis», confirmaciones |
-| Verde suave | `#D1FAE5` | 209 · 250 · 229 | Etiqueta «Gratis para empezar» |
+| Gris | `#5C5650` | 92 · 86 · 80 | Notas, pies, la URL |
+| Línea | `#E4DED3` | 228 · 222 · 211 | Bordes y separadores |
+| Papel 2 | `#F1EDE5` | 241 · 237 · 229 | Fondos de tarjetas |
+| Azul suave | `#E9ECF1` | 233 · 236 · 241 | Fondos de etiquetas azules |
+| Verde | `#3D6E3C` | 61 · 110 · 60 | «Gratis», confirmaciones (de Cossack Green) |
+| Verde suave | `#E9F0E6` | 233 · 240 · 230 | Etiqueta «Gratis para empezar» |
+| Rojo | `#A62C37` | 166 · 44 · 55 | Errores (Carmine Red) |
 
-**Tarjetas (un color por serie de vídeos**, el mismo que usa la app para cada tipo de material):
+**Tarjetas (un color por serie de vídeos**, el mismo que usa la app para cada tipo de material; tintes de colores del
+diccionario sobre el papel):
 
 | Serie | Fondo | Texto sobre él |
 |---|---|---|
-| Programación didáctica | Celeste `#E0F2FE` | `#0369A1` |
-| Situaciones de aprendizaje | Amarillo `#FEF9C3` | `#B45309` |
-| Corrección y evaluación | Verde suave `#D1FAE5` | `#047857` |
-| Cuaderno del docente | Lila `#F3E8FF` | `#7E22CE` |
-| Documentos y plantillas | Rosa `#FCE7F3` | `#BE185D` |
-| Certificados de profesionalidad | Papel 2 `#F5F5F4` | `#44403C` |
-| Novedades | Tinta `#1C1917` | Sol `#FDE68A` |
+| Programación didáctica | Glauco `#DDE6E5` | `#12354E` (Dark Tyrian Blue) |
+| Situaciones de aprendizaje | Azufre `#F6EECD` | `#71502F` (Pale Raw Umber) |
+| Corrección y evaluación | Verde turquesa `#DDEBE0` | `#2F5F3A` |
+| Cuaderno del docente | Lavanda `#E7E0E8` | `#40456A` (Violet Blue) |
+| Documentos y plantillas | Rosa corintio `#F7E1DE` | `#8C3B36` |
+| Certificados de profesionalidad | Papel 2 `#F1EDE5` | `#44403C` |
+| Novedades | Tinta `#1C1917` | Sol `#FBE6A0` |
 
-**Guiño volcánico** (solo como luz de fondo en vídeo, nunca para texto): Lava `#EA580C`, Ascua `#F59E0B`, Basalto `#292524`.
+**Guiño volcánico** (solo como luz de fondo en vídeo, nunca para texto): Lava `#AE5224` (Burnt Sienna), Ascua `#F99D1B`
+(Yellow Orange), Basalto `#292524`.
+
+Todos los textos de estas tablas llegan a un contraste de 4,5:1 sobre su fondo. La app tiene también un tema de noche con
+los mismos colores aclarados (`src/index.css` de la app).
 
 ## Tipografías
 
@@ -96,7 +109,7 @@ Europa occidental). Para instalarlas: doble clic en cada `.ttf` → «Instalar»
 
 ## Estilo visual
 
-- **Fondos**: papel claro con brillos muy suaves (sol arriba a la derecha, azul abajo a la izquierda), o tinta oscura
+- **Fondos**: papel claro con brillos muy suaves (sol arriba a la derecha, mar abajo a la izquierda), o tinta oscura
   para novedades. Se ven en `youtube/04-miniaturas/fondos/`.
 - **Lo que se enseña es la app de verdad**: ventanas de la app con sombra suave, hojas de papel con tablas (como un
   documento de Word). Capturas en `recursos/capturas/`.
