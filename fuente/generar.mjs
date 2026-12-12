@@ -24,22 +24,22 @@ const FILTRO = process.argv[2] ?? ''
 export const C = {
   ink: '#1C1917',
   ink2: '#44403C',
-  muted: '#78716C',
-  faint: '#A8A29E',
-  line: '#E7E5E4',
-  line2: '#D6D3D1',
-  paper: '#FAFAF9',
-  paper2: '#F5F5F4',
+  muted: '#5C5650',
+  faint: '#9C958C',
+  line: '#E4DED3',
+  line2: '#D3CBBD',
+  paper: '#F7F4EE',
+  paper2: '#F1EDE5',
   white: '#FFFFFF',
-  accent: '#2563EB',
-  accentSoft: '#DBEAFE',
-  sea: '#60A5FA',
-  sun: '#FDE68A',
-  success: '#059669',
-  successSoft: '#D1FAE5',
+  accent: '#22385A',
+  accentSoft: '#E9ECF1',
+  sea: '#A5C8D1',
+  sun: '#FBE6A0',
+  success: '#3D6E3C',
+  successSoft: '#E9F0E6',
   basalt: '#292524',
-  lava: '#EA580C',
-  ember: '#F59E0B',
+  lava: '#AE5224',
+  ember: '#F99D1B',
 }
 
 const b64 = (f) => readFileSync(join(AQUI, 'fonts', f)).toString('base64')
@@ -50,7 +50,7 @@ const FONTS = `@font-face{font-family:Newsreader;src:url(data:font/woff2;base64,
 const MOUNTAIN = 'M5 23.5 L13.2 12.6 C13.7 11.9 14.7 11.9 15.2 12.6 L17.4 15.5 L19 13.8 C19.5 13.3 20.3 13.3 20.7 13.9 L27 23.5 Z'
 
 /** Elementos del isotipo (Teide, sol y mar) en su caja de 32×32. */
-function markInner({ bg = C.ink, mountain = C.paper, sun = C.sun, sea = C.sea, rounded = true, art = 1 } = {}) {
+function markInner({ bg = C.accent, mountain = C.paper, sun = C.sun, sea = C.sea, rounded = true, art = 1 } = {}) {
   const rect = bg ? `<rect width="32" height="32"${rounded ? ' rx="9"' : ''} fill="${bg}"/>` : ''
   return `${rect}<g transform="translate(16 16) scale(${art}) translate(-16 -16)"><circle cx="22.5" cy="10" r="2.6" fill="${sun}"/><path d="${MOUNTAIN}" fill="${mountain}"/><path d="M5 25.2 H27" stroke="${sea}" stroke-width="1.6" stroke-linecap="round"/></g>`
 }
@@ -293,12 +293,12 @@ add('youtube/02-banner/guia-zonas-del-banner.png', 2560, 1440, banner({ guia: tr
 // ── Miniaturas 1280×720 ──
 // Series (= listas de reproducción): cada una con el color de tarjeta que usa la app.
 export const SERIES = [
-  { id: 'programacion-didactica', nombre: 'Programación didáctica', bg: '#E0F2FE', fg: '#0369A1', titulo: 'Tu programación, <em>apartado a apartado</em>', hoja: 'Programación didáctica' },
-  { id: 'situaciones-de-aprendizaje', nombre: 'Situaciones de aprendizaje', bg: '#FEF9C3', fg: '#B45309', titulo: 'Una SA con el <em>currículo canario</em>', captura: '04-sa-lista' },
-  { id: 'correccion-y-evaluacion', nombre: 'Corrección y evaluación', bg: '#D1FAE5', fg: '#047857', titulo: 'Corrige con <em>una foto</em>', captura: '08-quien-es-quien' },
-  { id: 'cuaderno', nombre: 'Cuaderno del docente', bg: '#F3E8FF', fg: '#7E22CE', titulo: 'Tus grupos, <em>por criterios</em>', captura: '13-cuaderno-grupos' },
-  { id: 'documentos-y-plantillas', nombre: 'Documentos y plantillas', bg: '#FCE7F3', fg: '#BE185D', titulo: 'Actas e informes, <em>gratis</em>', hoja: 'Acta de la sesión de evaluación' },
-  { id: 'certificados-de-profesionalidad', nombre: 'Certificados de profesionalidad', bg: '#F5F5F4', fg: '#44403C', titulo: 'El anexo IV, <em>con el BOE</em>', hoja: 'Anexo IV del módulo' },
+  { id: 'programacion-didactica', nombre: 'Programación didáctica', bg: '#DDE6E5', fg: '#12354E', titulo: 'Tu programación, <em>apartado a apartado</em>', hoja: 'Programación didáctica' },
+  { id: 'situaciones-de-aprendizaje', nombre: 'Situaciones de aprendizaje', bg: '#F6EECD', fg: '#71502F', titulo: 'Una SA con el <em>currículo canario</em>', captura: '04-sa-lista' },
+  { id: 'correccion-y-evaluacion', nombre: 'Corrección y evaluación', bg: '#DDEBE0', fg: '#2F5F3A', titulo: 'Corrige con <em>una foto</em>', captura: '08-quien-es-quien' },
+  { id: 'cuaderno', nombre: 'Cuaderno del docente', bg: '#E7E0E8', fg: '#40456A', titulo: 'Tus grupos, <em>por criterios</em>', captura: '13-cuaderno-grupos' },
+  { id: 'documentos-y-plantillas', nombre: 'Documentos y plantillas', bg: '#F7E1DE', fg: '#8C3B36', titulo: 'Actas e informes, <em>gratis</em>', hoja: 'Acta de la sesión de evaluación' },
+  { id: 'certificados-de-profesionalidad', nombre: 'Certificados de profesionalidad', bg: '#F1EDE5', fg: '#44403C', titulo: 'El anexo IV, <em>con el BOE</em>', hoja: 'Anexo IV del módulo' },
 ]
 export const NOVEDAD = { etiqueta: 'Novedad', titulo: 'Mapas mudos para <em>tus fichas</em>' }
 
@@ -405,7 +405,7 @@ header p{color:${C.muted};font-size:18px}
 <section><h2>Colores</h2><div class="sws">
 ${sw('Tinta', C.ink)}${sw('Papel', C.paper)}${sw('Azul', C.accent, false)}${sw('Mar', C.sea)}${sw('Sol', C.sun)}
 ${sw('Tinta 2', C.ink2)}${sw('Gris', C.muted)}${sw('Línea', C.line)}${sw('Azul suave', C.accentSoft)}${sw('Verde', C.success)}
-${sw('Amarillo', '#FEF9C3')}${sw('Celeste', '#E0F2FE')}${sw('Verde suave', '#D1FAE5')}${sw('Lila', '#F3E8FF')}${sw('Rosa', '#FCE7F3')}
+${sw('Amarillo', '#F6EECD')}${sw('Celeste', '#DDE6E5')}${sw('Verde suave', '#DDEBE0')}${sw('Lila', '#E7E0E8')}${sw('Rosa', '#F7E1DE')}
 </div>
 <h2 style="margin-top:44px">Tipografías</h2><div class="type"><div class="row"><div><div class="big">Newsreader</div><p>Titulares · Medium (500) · interletraje −2 %</p></div>
 <div><div class="gx">Geist</div><p>Textos, rótulos y botones · 400–600</p></div></div></div>
